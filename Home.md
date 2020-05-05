@@ -1,6 +1,6 @@
 Welcome to the mlbrowser wiki!
 
-In order to use this on a RaspberryPi 4 with multiple screens in 1080p@30:
+In order to use mlbrowser on a RaspberryPi 4 with multiple screens in 1080p@30:
 
 /boot/config.txt
 ```
